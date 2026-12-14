@@ -22,9 +22,15 @@
 
     <main>
         <section id="home">
-            <h2>Hello, I'm Idris</h2>
+            <h2>{{ judul_halaman }}</h2>
             <p>Saya adalah seseorang yang sedang mendalami dunia Web Development dan Cybersecurity. Saat ini saya fokus mempelajari cara membangun website dari nol serta memahami dasar-dasar keamanan aplikasi web.</p>
             <button type="button">Contact Me</button>
+
+            <form action="{{ url_for('update_judul') }}" method="POST">
+                <label for="judul_halaman">Ubah Judul Halaman:</label>
+                <input type="text" id="judul_halaman" name="judul_halaman" placeholder="Masukkan judul baru" required>
+                <button type="submit">Simpan Judul</button>
+            </form>
         </section>
     </main>
 
