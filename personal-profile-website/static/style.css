@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header & Navigasi */
+header {
+    background-color: #1e293b;
+    padding: 1.2rem 2rem;
+    border-bottom: 1px solid #334155;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #38bdf8;
+    letter-spacing: 0.5px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.75rem;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.25s ease;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Bagian Utama di Tengah Halaman */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1.5rem;
+    text-align: center;
+}
+
+#home {
+    max-width: 680px;
+}
+
+#home h2 {
+    font-size: clamp(2.25rem, 6vw, 3.75rem);
+    line-height: 1.15;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 1.25rem;
+}
+
+#home p {
+    font-size: 1.05rem;
+    color: #94a3b8;
+    margin-bottom: 2rem;
+}
+
+/* Tombol Contact Me */
+button {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 0.85rem 1.85rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+    transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+button:hover {
+    background-color: #3b82f6;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.5);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Footer di Bagian Bawah */
+footer {
+    background-color: #1e293b;
+    color: #94a3b8;
+    text-align: center;
+    padding: 1.25rem 1.5rem;
+    font-size: 0.9rem;
+    border-top: 1px solid #334155;
+}
+
+/* Responsif untuk HP */
+@media (max-width: 640px) {
+    header {
+        flex-direction: column;
+        padding: 1rem;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem 1.25rem;
+    }
+
+    main {
+        padding: 2.5rem 1.25rem;
+    }
+
+    #home p {
+        font-size: 1rem;
+    }
+
+    button {
+        width: 100%;
+        max-width: 300px;
+    }
+}
